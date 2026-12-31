@@ -1,0 +1,13 @@
+{
+  "idle": 8,
+  "walk": 10,
+  "run": 10,
+  "attack": 12,
+  "cast": 10,
+  "ultimate": 16,
+  "hit": 5,
+  "dodge": 8,
+  "block": 6,
+  "death": 12,
+  "victory": 10
+}

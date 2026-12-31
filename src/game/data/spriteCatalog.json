@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "heroes": [
+    {
+      "classId": "assassin",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "berserker",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "healer",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "mage",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "paladin",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "ranger",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "summoner",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "classId": "warrior",
+      "tiers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "kind": "bone_colossus",
+      "art": "/assets/enemies/bone_colossus.png"
+    },
+    {
+      "kind": "darkmage",
+      "art": "/assets/enemies/darkmage.png"
+    },
+    {
+      "kind": "demon_tyrant",
+      "art": "/assets/enemies/demon_tyrant.png"
+    },
+    {
+      "kind": "dragon",
+      "art": "/assets/enemies/dragon.png"
+    },
+    {
+      "kind": "goblin",
+      "art": "/assets/enemies/goblin.png"
+    },
+    {
+      "kind": "golem",
+      "art": "/assets/enemies/golem.png"
+    },
+    {
+      "kind": "imp",
+      "art": "/assets/enemies/imp.png"
+    },
+    {
+      "kind": "knight",
+      "art": "/assets/enemies/knight.png"
+    },
+    {
+      "kind": "shaman",
+      "art": "/assets/enemies/shaman.png"
+    },
+    {
+      "kind": "skeleton",
+      "art": "/assets/enemies/skeleton.png"
+    },
+    {
+      "kind": "slime",
+      "art": "/assets/enemies/slime.png"
+    },
+    {
+      "kind": "spider",
+      "art": "/assets/enemies/spider.png"
+    },
+    {
+      "kind": "treant",
+      "art": "/assets/enemies/treant.png"
+    },
+    {
+      "kind": "wolf",
+      "art": "/assets/enemies/wolf.png"
+    },
+    {
+      "kind": "wraith_devourer",
+      "art": "/assets/enemies/wraith_devourer.png"
+    }
+  ]
+}

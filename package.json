@@ -1,0 +1,44 @@
+{
+  "name": "runenlegion",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Runenlegion – Schattenkrone: Fantasy-Roguelike-Auto-Battler (Vertical Slice)",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "build:sheet": "npx esbuild tools/animation-sheet/build-sheet.ts --bundle --platform=node --format=esm --target=node22 --outfile=.cache/animation-sheet/build-sheet.mjs --external:@napi-rs/canvas && node .cache/animation-sheet/build-sheet.mjs",
+    "review:data": "npx esbuild tools/ability-review/dump-data.ts --bundle --platform=node --format=esm --target=node22 --outfile=.cache/ability-review/dump-data.mjs && node .cache/ability-review/dump-data.mjs",
+    "review:analyze": "sh tools/py.sh tools/ability-review/analyze_similarity.py",
+    "review:sheet": "npx esbuild tools/ability-review/build-review.ts --bundle --platform=node --format=esm --target=node22 --outfile=.cache/ability-review/build-review.mjs && node .cache/ability-review/build-review.mjs",
+    "review:silhouette": "npm run build:sheet -- --class warrior --silhouette",
+    "review:probe": "npm run review:silhouette && npx esbuild tools/ability-review/build-probe.ts --bundle --platform=node --format=esm --target=node22 --outfile=.cache/ability-review/build-probe.mjs && node .cache/ability-review/build-probe.mjs",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:tools": "sh tools/py.sh -m unittest discover -s tools -p 'test_*.py' -v",
+    "check:sprites": "sh tools/py.sh tools/check_sprite_assets.py",
+    "update:sprites": "sh tools/py.sh tools/build_frames.py --update-manifest",
+    "verify:sprites": "sh tools/verify_sprites.sh",
+    "write:catalog": "sh tools/py.sh tools/build_frames.py --write-catalog",
+    "measure:fps": "npx esbuild tools/arena-measure/fps.ts --bundle --platform=node --format=esm --target=node22 --outfile=.cache/arena-measure/fps.mjs --external:@napi-rs/canvas --log-level=error && node .cache/arena-measure/fps.mjs",
+    "measure:fps:live": "vite --host 127.0.0.1 --port 4317 --strictPort --open /tools/arena-measure/fps.html",
+    "check:pixels": "npx esbuild tools/arena-measure/check-pixels.ts --bundle --platform=node --format=esm --target=node22 --outfile=.cache/arena-measure/check-pixels.mjs --external:@napi-rs/canvas --log-level=error && node .cache/arena-measure/check-pixels.mjs",
+    "check:pixels:update": "npm run check:pixels -- --update"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^31.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.5"
+  }
+}

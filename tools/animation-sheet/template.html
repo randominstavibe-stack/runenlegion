@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0810" />
+    <title>Runenlegion — Animationssheet T1–T4</title>
+    <meta
+      name="description"
+      content="Alle Standardangriffe, aktiven Fähigkeiten und Ultimaten aller acht Klassen und vier Stufen als GIF — gerendert mit dem echten Arena-Renderer."
+    />
+    <link rel="stylesheet" href="./sheet.css" />
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <div class="page-grid" aria-hidden="true"></div>
+
+    <header class="hero">
+      <div class="hero-copy">
+        <div class="kicker">RUNENLEGION · ANIMATIONSAUDIT</div>
+        <h1>Jede Fähigkeit.<br /><em>Jede Stufe. In Bewegung.</em></h1>
+        <p class="lead">
+          Das komplette Bewegungsrepertoire der Legion: alle Standardangriffe, alle
+          aktiven Fähigkeiten und alle Ultimaten von T1 bis T4. Jede Karte ist ein GIF aus dem
+          echten Arena-Renderer — dieselben Frames, dieselben Effekte, dieselbe
+          Ultimaten-Inszenierung wie im Kampf.
+        </p>
+        <div class="hero-notes">
+          <span>20 FPS · ECHTZEIT</span>
+          <span>OHNE SCHADENSZAHLEN</span>
+          <span>FIGUR-VFX: FROST · BRAND · GIFT</span>
+          <span>{{CLIPS}} CLIPS</span>
+        </div>
+        <a class="download" href="./runenlegion-animations.zip" download>
+          <span>KOMPLETTES SHEET ALS ZIP</span>
+          <small>{{CLIPS}} GIFs + {{CLIPS}} Poster</small>
+        </a>
+      </div>
+      <aside class="hero-panel">
+        <div class="panel-label">AUF EINEN BLICK</div>
+        <div class="stat-grid">
+          <div class="stat"><strong id="statClips">{{CLIPS}}</strong><span>Clips</span></div>
+          <div class="stat"><strong id="statClasses">{{CLASSES}}</strong><span>Klassen</span></div>
+          <div class="stat"><strong id="statTiers">{{TIERS}}</strong><span>Klassenstufen</span></div>
+          <div class="stat"><strong id="statUltimates">{{ULTIMATES}}</strong><span>Ultimaten</span></div>
+        </div>
+        <p class="panel-note">
+          Eine Bühne, bis zu drei Übungsziele, bei Gruppenfähigkeiten ein Verbündeter:
+          Die Umgebung bleibt absichtlich ruhig, damit Kontur, Antizipation und Nachhall
+          direkt vergleichbar sind.
+        </p>
+        <div class="legend">
+          <span><i class="dot basic"></i>Standardangriff</span>
+          <span><i class="dot ability"></i>Fähigkeit</span>
+          <span><i class="dot ultimate"></i>Ultimate</span>
+        </div>
+      </aside>
+    </header>
+
+    <main>
+      <section class="filters" aria-label="Animationssheet filtern">
+        <div class="filter-row">
+          <div class="filter-block">
+            <span class="filter-label">Klasse</span>
+            <div class="chips" id="classFilter"></div>
+          </div>
+          <div class="filter-block">
+            <span class="filter-label">Stufe</span>
+            <div class="chips" id="tierFilter"></div>
+          </div>
+          <div class="filter-block">
+            <span class="filter-label">Typ</span>
+            <div class="chips" id="kindFilter"></div>
+          </div>
+        </div>
+        <div class="filter-row filter-row-bottom">
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="search"
+              type="search"
+              placeholder="Fähigkeit, Klasse, Stichwort …"
+              autocomplete="off"
+              aria-label="Animationssheet durchsuchen"
+            />
+          </label>
+          <button class="reset" id="reset" type="button">Filter zurücksetzen</button>
+          <button class="reset" id="pauseToggle" type="button" aria-pressed="false">Animationen pausieren</button>
+          <div class="count" id="count" role="status" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="sheet" id="sheet" aria-label="Alle Animationen"></section>
+
+      <div class="empty" id="empty" hidden>
+        <div class="empty-mark">✦</div>
+        <h2>Keine Clips für diese Auswahl.</h2>
+        <p>Setze die Filter zurück oder suche nach einem anderen Stichwort.</p>
+        <button class="reset" type="button" id="emptyReset">Alles anzeigen</button>
+      </div>
+
+      <section class="method">
+        <div>
+          <div class="kicker">WIE DAS SHEET FUNKTIONIERT</div>
+          <h2>Keine Neuzeichnung.<br /><em>Der echte Kampf.</em></h2>
+        </div>
+        <div class="method-copy">
+          <p>
+            Die GIFs entstehen aus den gebackenen Frames unter
+            <code>public/assets/characters</code>, den VFX-Rezepten aus
+            <code>kits.ts</code> und der klassen-eigenen Ultimate-Bühne. Der Lauf
+            zeichnet jede Szene mit <code>renderArena</code> — demselben Renderer,
+            der auch im Spiel läuft.
+          </p>
+          <ul>
+            <li><strong>Standardangriff:</strong> Attack-Pose, Klinge oder Geschoss, Einschlag am Ziel.</li>
+            <li><strong>Fähigkeit:</strong> Cast-Pose, VFX-Form am Wirker und am Ziel, Heil- oder Schildsegen bei Support.</li>
+            <li><strong>Ultimate:</strong> eigener 16-Frame-Satz plus die klassen-eigene Inszenierung über 1,3 Sekunden.</li>
+            <li><strong>Beschwörung:</strong> echte Assets und Größen — vom Knochendiener bis zum Höllentyrann.</li>
+          </ul>
+          <p class="fine">
+            Die Aufnahme läuft in Echtzeit (20 fps). Trefferzahlen und Tooltips sind
+            ausgeblendet; die HP-Leisten bleiben als Orientierung für Wirker und Ziele
+            sichtbar. Flächenfähigkeiten zeigen einen Ausschnitt mit bis zu drei
+            Übungsrittern. An der Figur sichtbar sind Frost, Brand und Gift; weitere
+            Zustände stehen in den Tags. Außerhalb des Sichtbereichs ersetzen Standbilder
+            die laufenden GIFs, und oben lässt sich die Bewegung jederzeit pausieren.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>RUNENLEGION / ANIMATIONSSHEET</span>
+      <span>T1–T4 · {{CLASSES}} KLASSEN · {{CLIPS}} GIFS</span>
+      <span>20 FPS · ECHTER ARENA-RENDERER</span>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div class="lightbox-backdrop" data-close></div>
+      <div class="lightbox-panel" role="document">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Schließen">×</button>
+        <div class="lightbox-media">
+          <img id="lightboxImage" alt="" />
+          <div class="lightbox-nav">
+            <button type="button" id="lightboxPrev" aria-label="Vorheriger Clip">←</button>
+            <span id="lightboxIndex"></span>
+            <button type="button" id="lightboxNext" aria-label="Nächster Clip">→</button>
+          </div>
+        </div>
+        <div class="lightbox-copy">
+          <div class="lightbox-kicker" id="lightboxKicker"></div>
+          <h2 id="lightboxTitle"></h2>
+          <p id="lightboxDesc"></p>
+          <dl class="lightbox-facts">
+            <div><dt>Element</dt><dd id="lightboxElement"></dd></div>
+            <div><dt>Ziel</dt><dd id="lightboxTarget"></dd></div>
+            <div><dt>Abklingzeit</dt><dd id="lightboxCooldown"></dd></div>
+            <div><dt>Animation</dt><dd id="lightboxVfx"></dd></div>
+          </dl>
+          <div class="lightbox-tags" id="lightboxTags"></div>
+          <p class="fine">GIF aus dem echten Renderer · 20 fps · Ausschnitt um Wirker und Ziele.</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./sheet-data.js"></script>
+    <script src="./sheet.js"></script>
+  </body>
+</html>

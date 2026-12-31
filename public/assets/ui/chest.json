@@ -1,0 +1,14 @@
+{
+  "closed": {
+    "file": "chest-closed.webp",
+    "width": 576,
+    "height": 538,
+    "bytes": 54060
+  },
+  "open": {
+    "file": "chest-open.webp",
+    "width": 576,
+    "height": 538,
+    "bytes": 64632
+  }
+}

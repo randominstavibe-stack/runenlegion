@@ -1,0 +1,273 @@
+{
+  "frames": {
+    "idle": 8,
+    "walk": 10,
+    "run": 10,
+    "attack": 12,
+    "cast": 10,
+    "ultimate": 16,
+    "hit": 5,
+    "dodge": 8,
+    "block": 6,
+    "death": 12,
+    "victory": 10
+  },
+  "classes": [
+    {
+      "classId": "assassin",
+      "tier": 1,
+      "canvas": [
+        445,
+        268
+      ]
+    },
+    {
+      "classId": "assassin",
+      "tier": 2,
+      "canvas": [
+        449,
+        271
+      ]
+    },
+    {
+      "classId": "assassin",
+      "tier": 3,
+      "canvas": [
+        447,
+        269
+      ]
+    },
+    {
+      "classId": "berserker",
+      "tier": 1,
+      "canvas": [
+        448,
+        275
+      ]
+    },
+    {
+      "classId": "berserker",
+      "tier": 2,
+      "canvas": [
+        453,
+        277
+      ]
+    },
+    {
+      "classId": "berserker",
+      "tier": 3,
+      "canvas": [
+        459,
+        281
+      ]
+    },
+    {
+      "classId": "berserker",
+      "tier": 4,
+      "canvas": [
+        445,
+        272
+      ]
+    },
+    {
+      "classId": "healer",
+      "tier": 1,
+      "canvas": [
+        450,
+        270
+      ]
+    },
+    {
+      "classId": "healer",
+      "tier": 2,
+      "canvas": [
+        456,
+        272
+      ]
+    },
+    {
+      "classId": "healer",
+      "tier": 3,
+      "canvas": [
+        450,
+        276
+      ]
+    },
+    {
+      "classId": "mage",
+      "tier": 1,
+      "canvas": [
+        450,
+        271
+      ]
+    },
+    {
+      "classId": "mage",
+      "tier": 2,
+      "canvas": [
+        450,
+        279
+      ]
+    },
+    {
+      "classId": "mage",
+      "tier": 3,
+      "canvas": [
+        453,
+        275
+      ]
+    },
+    {
+      "classId": "mage",
+      "tier": 4,
+      "canvas": [
+        451,
+        273
+      ]
+    },
+    {
+      "classId": "paladin",
+      "tier": 1,
+      "canvas": [
+        447,
+        268
+      ]
+    },
+    {
+      "classId": "paladin",
+      "tier": 2,
+      "canvas": [
+        446,
+        271
+      ]
+    },
+    {
+      "classId": "paladin",
+      "tier": 3,
+      "canvas": [
+        445,
+        270
+      ]
+    },
+    {
+      "classId": "paladin",
+      "tier": 4,
+      "canvas": [
+        472,
+        290
+      ]
+    },
+    {
+      "classId": "ranger",
+      "tier": 1,
+      "canvas": [
+        443,
+        266
+      ]
+    },
+    {
+      "classId": "ranger",
+      "tier": 3,
+      "canvas": [
+        458,
+        278
+      ]
+    },
+    {
+      "classId": "ranger",
+      "tier": 4,
+      "canvas": [
+        471,
+        297
+      ]
+    },
+    {
+      "classId": "summoner",
+      "tier": 1,
+      "canvas": [
+        447,
+        271
+      ]
+    },
+    {
+      "classId": "summoner",
+      "tier": 2,
+      "canvas": [
+        457,
+        271
+      ]
+    },
+    {
+      "classId": "summoner",
+      "tier": 3,
+      "canvas": [
+        476,
+        281
+      ]
+    },
+    {
+      "classId": "summoner",
+      "tier": 4,
+      "canvas": [
+        466,
+        274
+      ]
+    },
+    {
+      "classId": "warrior",
+      "tier": 1,
+      "canvas": [
+        445,
+        267
+      ]
+    },
+    {
+      "classId": "warrior",
+      "tier": 2,
+      "canvas": [
+        446,
+        268
+      ]
+    },
+    {
+      "classId": "warrior",
+      "tier": 3,
+      "canvas": [
+        448,
+        271
+      ]
+    },
+    {
+      "classId": "warrior",
+      "tier": 4,
+      "canvas": [
+        460,
+        287
+      ]
+    },
+    {
+      "classId": "assassin",
+      "tier": 4,
+      "canvas": [
+        468,
+        296
+      ]
+    },
+    {
+      "classId": "ranger",
+      "tier": 2,
+      "canvas": [
+        443,
+        265
+      ]
+    },
+    {
+      "classId": "healer",
+      "tier": 4,
+      "canvas": [
+        458,
+        280
+      ]
+    }
+  ]
+}

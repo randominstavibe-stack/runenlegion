@@ -1,0 +1,122 @@
+{
+  "frames": {
+    "idle": 8,
+    "walk": 10,
+    "run": 10,
+    "attack": 12,
+    "cast": 10,
+    "ultimate": 16,
+    "hit": 5,
+    "dodge": 8,
+    "block": 6,
+    "death": 12,
+    "victory": 10
+  },
+  "enemies": [
+    {
+      "kind": "darkmage",
+      "canvas": [
+        405,
+        254
+      ]
+    },
+    {
+      "kind": "dragon",
+      "canvas": [
+        439,
+        267
+      ]
+    },
+    {
+      "kind": "goblin",
+      "canvas": [
+        394,
+        242
+      ]
+    },
+    {
+      "kind": "golem",
+      "canvas": [
+        413,
+        245
+      ]
+    },
+    {
+      "kind": "imp",
+      "canvas": [
+        392,
+        241
+      ]
+    },
+    {
+      "kind": "knight",
+      "canvas": [
+        399,
+        244
+      ]
+    },
+    {
+      "kind": "shaman",
+      "canvas": [
+        413,
+        254
+      ]
+    },
+    {
+      "kind": "skeleton",
+      "canvas": [
+        396,
+        243
+      ]
+    },
+    {
+      "kind": "slime",
+      "canvas": [
+        399,
+        254
+      ]
+    },
+    {
+      "kind": "spider",
+      "canvas": [
+        434,
+        234
+      ]
+    },
+    {
+      "kind": "treant",
+      "canvas": [
+        394,
+        233
+      ]
+    },
+    {
+      "kind": "wolf",
+      "canvas": [
+        470,
+        247
+      ]
+    },
+    {
+      "kind": "wraith_devourer",
+      "canvas": [
+        469,
+        276
+      ]
+    },
+    {
+      "kind": "demon_tyrant",
+      "canvas": [
+        462,
+        279
+      ]
+    },
+    {
+      "kind": "bone_colossus",
+      "canvas": [
+        460,
+        276
+      ]
+    }
+  ]
+}

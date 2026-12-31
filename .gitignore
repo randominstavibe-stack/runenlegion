@@ -1,0 +1,8 @@
+/freebuff-sites-build/
+/.cache/
+/node_modules/
+/dist/
+/artifacts/
+/.venv/
+__pycache__/
+*.pyc

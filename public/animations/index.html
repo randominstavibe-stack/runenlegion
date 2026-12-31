@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08070c" />
+    <title>Runenlegion — Pixel-FX Lab</title>
+    <meta
+      name="description"
+      content="Zehn handgebaute Animationsprototypen für Runenlegion: fünf Helden- und Monsterangriffe, fünf Ultimates."
+    />
+    <link rel="stylesheet" href="./showcase.css" />
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <div class="page-grid" aria-hidden="true"></div>
+
+    <header class="site-head">
+      <a class="brand" href="/" aria-label="Zurück zum Spiel">
+        <span class="brand-mark">R</span>
+        <span class="brand-text">
+          <strong>RUNENLEGION</strong>
+          <small>PIXEL-FX LAB</small>
+        </span>
+      </a>
+      <div class="head-meta">
+        <span class="live-dot"></span>
+        <span>Prototyp 01—10</span>
+        <span class="head-slash">/</span>
+        <span>30 FPS SIMULATION</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="section-kicker">KAMPFANIMATION / NEUES SYSTEM</div>
+          <h1>Zehn Momente,<br /><em>die man fühlt.</em></h1>
+          <p class="hero-lead">
+            Ein neues Animationsvokabular für Runenlegion: klare Antizipation, ein
+            einziger leuchtender Kontaktmoment, eingefrorene Wirkung und ein
+            Nachhall aus Licht, Rauch und Trümmern.
+          </p>
+          <div class="hero-tags">
+            <span>ANTICIPATION</span>
+            <span>CONTACT FREEZE</span>
+            <span>LIGHT &amp; DEBRIS</span>
+            <span>FOLLOW-THROUGH</span>
+          </div>
+        </div>
+        <aside class="hero-note">
+          <div class="hero-note-index">01 / 10</div>
+          <p>
+            Jede Szene ist eine eigene Choreografie — gebaut aus den Techniken,
+            nicht aus den Effekten der Referenz. Die Figuren und Monster stammen
+            aus dem Spiel, die Bühne ist eine eigens gebaute Pixelbühne.
+            Technik-Referenz:
+            <a href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noreferrer noopener">pixelfx ↗</a>
+            und
+            <a href="https://patch.gg/patch/pixel-effects" target="_blank" rel="noreferrer noopener">Pixel Effects ↗</a>.
+          </p>
+          <div class="hero-note-small">
+            <span>ZUM PRÜFEN</span>
+            <span>GIF EXPORT PRO KARTE</span>
+          </div>
+        </aside>
+      </section>
+
+      <div class="toolbar">
+        <div class="toolbar-copy">
+          <span class="toolbar-label">LIVE-VORSCHAU</span>
+          <span class="toolbar-hint">Klicke ↺ zum Wiederholen. „GIF“ rendert die Szene als Datei.</span>
+        </div>
+        <div class="toolbar-actions">
+          <label class="select-wrap">
+            <span>Tempo</span>
+            <select id="speed" aria-label="Abspielgeschwindigkeit">
+              <option value="0.5">0,5×</option>
+              <option value="1" selected>1×</option>
+              <option value="1.5">1,5×</option>
+            </select>
+          </label>
+          <button type="button" class="ghost-btn" id="pause" aria-pressed="false">Pause</button>
+        </div>
+      </div>
+
+      <div id="showcase"></div>
+
+      <section class="method">
+        <div class="method-head">
+          <div>
+            <div class="section-kicker">DAS SYSTEM DAHINTER</div>
+            <h2>Nicht mehr Effekt.<br /><em>Eine Bewegung.</em></h2>
+          </div>
+          <p>
+            Die zehn Szenen sind so gebaut, dass sie sich auf jede Klasse und jeden
+            Gegnertyp übertragen lassen: erst die Absicht, dann der Treffer, dann
+            die Welt, die reagiert.
+          </p>
+        </div>
+        <div class="method-grid">
+          <article>
+            <span class="method-no">01</span>
+            <h3>Antizipation</h3>
+            <p>Die Figur lädt sichtbar auf. Der Effekt beginnt vor dem Treffer — als Spannung, nicht als Dekoration.</p>
+          </article>
+          <article>
+            <span class="method-no">02</span>
+            <h3>Kontakt-Freeze</h3>
+            <p>Ein bis drei Frames Stillstand im Impact. Der Augenblick wird lesbar, bevor die Welt weiterläuft.</p>
+          </article>
+          <article>
+            <span class="method-no">03</span>
+            <h3>Licht als Form</h3>
+            <p>Additive Glows, harte Rims und ein heißer Kern. Licht beschreibt die Waffe, nicht nur den Raum.</p>
+          </article>
+          <article>
+            <span class="method-no">04</span>
+            <h3>Physik &amp; Nachhall</h3>
+            <p>Funken mit Drag, Splitter mit Gravitation, Rauch mit Volumen. Jede Wirkung hat ein Ende.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="approval">
+        <div class="approval-mark">✦</div>
+        <div>
+          <div class="section-kicker">NÄCHSTER SCHRITT</div>
+          <h2>Erst prüfen. Dann ausrollen.</h2>
+          <p>
+            Diese Seite zeigt ausschließlich die zehn Beispiele. Kampfwerte,
+            Trefferlogik und bestehende Fähigkeiten bleiben unverändert. Nach
+            deiner Freigabe kann derselbe Baukasten auf alle Fähigkeiten,
+            Charaktere und Monster angewendet werden.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <span>RUNENLEGION / ANIMATION PROTOTYPES</span>
+      <span>KEINE KAMPFWERTE VERÄNDERT</span>
+      <span>2026</span>
+    </footer>
+
+    <div class="boot" id="boot">
+      <div class="boot-ring" aria-hidden="true"></div>
+      <div class="boot-label">Lade Helden, Monster und Licht …</div>
+      <div class="boot-sub">Die Bühne wird gebaut.</div>
+    </div>
+
+    <script type="module" src="./showcase.js"></script>
+  </body>
+</html>

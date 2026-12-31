@@ -1,0 +1,354 @@
+[
+  {
+    "classId": "warrior",
+    "tier": 1,
+    "label": "Krieger · Stufe 1",
+    "file": "/assets/characters/warrior/tier_1/base.png",
+    "size": {
+      "w": 168,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "warrior",
+    "tier": 2,
+    "label": "Krieger · Stufe 2",
+    "file": "/assets/characters/warrior/tier_2/base.png",
+    "size": {
+      "w": 205,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "warrior",
+    "tier": 3,
+    "label": "Krieger · Stufe 3",
+    "file": "/assets/characters/warrior/tier_3/base.png",
+    "size": {
+      "w": 215,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "warrior",
+    "tier": 4,
+    "label": "Krieger · Stufe 4",
+    "file": "/assets/characters/warrior/tier_4/base.png",
+    "size": {
+      "w": 245,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "mage",
+    "tier": 1,
+    "label": "Magier · Stufe 1",
+    "file": "/assets/characters/mage/tier_1/base.png",
+    "size": {
+      "w": 172,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "mage",
+    "tier": 2,
+    "label": "Magier · Stufe 2",
+    "file": "/assets/characters/mage/tier_2/base.png",
+    "size": {
+      "w": 188,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "mage",
+    "tier": 3,
+    "label": "Magier · Stufe 3",
+    "file": "/assets/characters/mage/tier_3/base.png",
+    "size": {
+      "w": 184,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "mage",
+    "tier": 4,
+    "label": "Magier · Stufe 4",
+    "file": "/assets/characters/mage/tier_4/base.png",
+    "size": {
+      "w": 234,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "assassin",
+    "tier": 1,
+    "label": "Assassine · Stufe 1",
+    "file": "/assets/characters/assassin/tier_1/base.png",
+    "size": {
+      "w": 177,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "assassin",
+    "tier": 2,
+    "label": "Assassine · Stufe 2",
+    "file": "/assets/characters/assassin/tier_2/base.png",
+    "size": {
+      "w": 227,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "assassin",
+    "tier": 3,
+    "label": "Assassine · Stufe 3",
+    "file": "/assets/characters/assassin/tier_3/base.png",
+    "size": {
+      "w": 229,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "assassin",
+    "tier": 4,
+    "label": "Assassine · Stufe 4",
+    "file": "/assets/characters/assassin/tier_4/base.png",
+    "size": {
+      "w": 196,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "ranger",
+    "tier": 1,
+    "label": "Bogenschütze · Stufe 1",
+    "file": "/assets/characters/ranger/tier_1/base.png",
+    "size": {
+      "w": 176,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "ranger",
+    "tier": 2,
+    "label": "Bogenschütze · Stufe 2",
+    "file": "/assets/characters/ranger/tier_2/base.png",
+    "size": {
+      "w": 181,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "ranger",
+    "tier": 3,
+    "label": "Bogenschütze · Stufe 3",
+    "file": "/assets/characters/ranger/tier_3/base.png",
+    "size": {
+      "w": 230,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "ranger",
+    "tier": 4,
+    "label": "Bogenschütze · Stufe 4",
+    "file": "/assets/characters/ranger/tier_4/base.png",
+    "size": {
+      "w": 239,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "berserker",
+    "tier": 1,
+    "label": "Berserker · Stufe 1",
+    "file": "/assets/characters/berserker/tier_1/base.png",
+    "size": {
+      "w": 248,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "berserker",
+    "tier": 2,
+    "label": "Berserker · Stufe 2",
+    "file": "/assets/characters/berserker/tier_2/base.png",
+    "size": {
+      "w": 249,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "berserker",
+    "tier": 3,
+    "label": "Berserker · Stufe 3",
+    "file": "/assets/characters/berserker/tier_3/base.png",
+    "size": {
+      "w": 255,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "berserker",
+    "tier": 4,
+    "label": "Berserker · Stufe 4",
+    "file": "/assets/characters/berserker/tier_4/base.png",
+    "size": {
+      "w": 249,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "paladin",
+    "tier": 1,
+    "label": "Paladin · Stufe 1",
+    "file": "/assets/characters/paladin/tier_1/base.png",
+    "size": {
+      "w": 170,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "paladin",
+    "tier": 2,
+    "label": "Paladin · Stufe 2",
+    "file": "/assets/characters/paladin/tier_2/base.png",
+    "size": {
+      "w": 213,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "paladin",
+    "tier": 3,
+    "label": "Paladin · Stufe 3",
+    "file": "/assets/characters/paladin/tier_3/base.png",
+    "size": {
+      "w": 221,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "paladin",
+    "tier": 4,
+    "label": "Paladin · Stufe 4",
+    "file": "/assets/characters/paladin/tier_4/base.png",
+    "size": {
+      "w": 238,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "healer",
+    "tier": 1,
+    "label": "Heiler · Stufe 1",
+    "file": "/assets/characters/healer/tier_1/base.png",
+    "size": {
+      "w": 181,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "healer",
+    "tier": 2,
+    "label": "Heiler · Stufe 2",
+    "file": "/assets/characters/healer/tier_2/base.png",
+    "size": {
+      "w": 191,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "healer",
+    "tier": 3,
+    "label": "Heiler · Stufe 3",
+    "file": "/assets/characters/healer/tier_3/base.png",
+    "size": {
+      "w": 174,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "healer",
+    "tier": 4,
+    "label": "Heiler · Stufe 4",
+    "file": "/assets/characters/healer/tier_4/base.png",
+    "size": {
+      "w": 202,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "summoner",
+    "tier": 1,
+    "label": "Beschwörer · Stufe 1",
+    "file": "/assets/characters/summoner/tier_1/base.png",
+    "size": {
+      "w": 197,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "summoner",
+    "tier": 2,
+    "label": "Beschwörer · Stufe 2",
+    "file": "/assets/characters/summoner/tier_2/base.png",
+    "size": {
+      "w": 188,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "summoner",
+    "tier": 3,
+    "label": "Beschwörer · Stufe 3",
+    "file": "/assets/characters/summoner/tier_3/base.png",
+    "size": {
+      "w": 204,
+      "h": 250
+    },
+    "source": "generated"
+  },
+  {
+    "classId": "summoner",
+    "tier": 4,
+    "label": "Beschwörer · Stufe 4",
+    "file": "/assets/characters/summoner/tier_4/base.png",
+    "size": {
+      "w": 207,
+      "h": 250
+    },
+    "source": "generated"
+  }
+]

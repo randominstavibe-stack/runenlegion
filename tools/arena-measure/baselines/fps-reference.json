@@ -1,0 +1,25 @@
+{
+  "hinweis": "Historische rAF-Messung im Cloud-Browser (1440x900, Software-Darstellung, T4a bei 1x) mit zusaetzlicher Zeitmessung um jedes drawImage. Vorher = Stand vor der Optimierung, Nachher = Zwischenstand der Optimierung (nicht letzter Stand). Nicht eins zu eins mit der einfachen Bildmessung der Live-Seite vergleichbar; absolute Werte haengen von Rechner und Browser ab.",
+  "vorher": {
+    "frames": 295,
+    "durationSec": 11.8,
+    "p95Ms": 80,
+    "windows": {
+      "ruhig": { "frames": 133, "fps": 30.9, "avgMs": 32.4, "p95Ms": 80 },
+      "doppel-ult": { "frames": 64, "fps": 21.4, "avgMs": 46.6, "p95Ms": 70 },
+      "dicht": { "frames": 35, "fps": 26.2, "avgMs": 38.1, "p95Ms": 70 },
+      "gesamt": { "frames": 272, "fps": 25.6, "avgMs": 39.1, "p95Ms": 72 }
+    }
+  },
+  "nachher": {
+    "frames": 586,
+    "durationSec": 17.2,
+    "p95Ms": 57,
+    "windows": {
+      "ruhig": { "frames": 185, "fps": 42.8, "avgMs": 23.3, "p95Ms": 43 },
+      "doppel-ult": { "frames": 119, "fps": 39.5, "avgMs": 25.3, "p95Ms": 39 },
+      "dicht": { "frames": 94, "fps": 23.5, "avgMs": 42.5, "p95Ms": 68 },
+      "gesamt": { "frames": 478, "fps": 35.9, "avgMs": 27.9, "p95Ms": 57 }
+    }
+  }
+}
