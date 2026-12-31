@@ -2,7 +2,17 @@
 /.cache/
 /node_modules/
 /dist/
-/artifacts/
 /.venv/
 __pycache__/
 *.pyc
+
+# Arbeitsmaterial bleibt draußen. Nur die Eingaben und Prüfblätter des
+# T2-Silhouettenpasses (Tests und Doku brauchen sie) sind eingecheckt.
+/artifacts/*
+!/artifacts/sprite-src/
+/artifacts/sprite-src/*
+!/artifacts/sprite-src/t2-bases/
+!/artifacts/frames/
+/artifacts/frames/*
+!/artifacts/frames/t2-silhouette-anchors.png
+!/artifacts/frames/t2-silhouette-art-pass.png

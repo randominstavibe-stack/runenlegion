@@ -3,6 +3,13 @@
 Fantasy-Roguelike-Auto-Battler (Vertical Slice). React 18, TypeScript und Vite;
 die Arena wird auf Canvas gezeichnet.
 
+Öffentliches Repository:
+<https://github.com/randominstavibe-stack/runenlegion> (Branch `main`).
+
+```sh
+git clone https://github.com/randominstavibe-stack/runenlegion.git
+```
+
 ## Start
 
 ```sh

@@ -2,8 +2,12 @@
 
 Diese Datei ist für die Weiterarbeit in einem neuen Chat gedacht. Sie nennt
 den aktuellen Stand, die letzten Änderungen, die Prüfergebnisse und die
-offenen Punkte. Der Code und die übrige Doku stehen im Repository
-`randominstavibe-stack/runenlegion` (Branch `main`).
+offenen Punkte. Der Code und die übrige Doku stehen im **öffentlichen**
+Repository `randominstavibe-stack/runenlegion` (Branch `main`):
+
+```sh
+git clone https://github.com/randominstavibe-stack/runenlegion.git
+```
 
 ## Projekt in Kürze
 
@@ -20,6 +24,8 @@ offenen Punkte. Der Code und die übrige Doku stehen im Repository
   Quellen und Werkzeuge: `assets-source/`, `tools/`.
 
 ## Schnellstart
+
+Im geklonten Repository:
 
 ```sh
 npm ci
@@ -91,7 +97,8 @@ Spielmechanik und Spieldaten wurden in diesen Änderungen nicht angepasst.
 | Prüfung | Ergebnis |
 | --- | --- |
 | `tsc --noEmit` | grün |
-| `npm test` | 445 von 445 grün |
+| `npm test` | 445 von 445 grün (auch im frischen Clone geprüft) |
+| `npm run test:tools` | 8 von 8 grün |
 | `npm run check:pixels` | Primitive 240/240, Tint 3/3, Klassen-FX 477/477, Einzelbühnen 64/64 grün; Vollbild-Szenen 12 geprüft, **3 abweichend** |
 | `npm run build` | grün |
 
@@ -135,14 +142,19 @@ Abschnitt.
 
 ### 3. Arbeitsmaterial nicht im Repository
 
-- `artifacts/` (1,4 GB: Screenshots, Prüfblätter, Rohbilder) ist nicht
-  eingecheckt, ebenso `dist/`, `freebuff-sites-build/`, `.cache/`, `.venv/`
-  und `node_modules/`.
-- Die Doku verweist für die Neuerzeugung von Sprites auf Rohbilder unter
-  `artifacts/sprite-src/`. Diese Rohbilder fehlen im Repository. Die fertigen
-  Sprites, Frames und Manifeste sind vollständig in `public/assets/` und
-  `src/game/data/` enthalten; ohne die Rohbilder lässt sich das bestehende
-  Design nicht neu ableiten, aber normal weiterarbeiten.
+- Fast alles unter `artifacts/` (1,4 GB: Screenshots, Prüfblätter, Rohbilder)
+  ist nicht eingecheckt, ebenso `dist/`, `freebuff-sites-build/`, `.cache/`,
+  `.venv/` und `node_modules/`.
+- **Eingecheckt** sind die Eingaben und Prüfblätter des T2-Silhouettenpasses:
+  `artifacts/sprite-src/t2-bases/` (8 PNGs) sowie
+  `artifacts/frames/t2-silhouette-anchors.png` und
+  `artifacts/frames/t2-silhouette-art-pass.png`. `npm test` und
+  `npm run test:tools` brauchen sie; `.gitignore` nimmt genau diese Pfade aus.
+- Die übrigen Rohbilder für die Neuerzeugung von Sprites (z. B.
+  `artifacts/sprite-src/<klasse>-tier<n>-gen.jpg`, `chest-*-gen.jpg`) fehlen
+  im Repository. Die fertigen Sprites, Frames und Manifeste sind vollständig
+  in `public/assets/` und `src/game/data/` enthalten; ohne die Rohbilder lässt
+  sich das bestehende Design nicht neu ableiten, aber normal weiterarbeiten.
 
 ### 4. Skills
 
